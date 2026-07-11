@@ -1,4 +1,5 @@
 <div align="center">
+![Uploading image.png…]()
 
 # 🪙 Tokenmaxxing
 ### The field guide to enterprise AI's most expensive flex
